@@ -1,1 +1,27 @@
-# querypilot
+# QueryPilot — Read-only SQL analytics
+
+Independent portfolio application with original responsive HTML/CSS/JavaScript interface.
+
+## Stack
+Python FastAPI · SQLite
+
+## Version 2 features
+Sample sales schema, five preset SQL queries, read-only authorizer, elapsed time, result charts, CSV, local query history and saved snippets.
+
+## Design comparison
+[Metabase SQL editor, saved questions and snippets](https://www.metabase.com/docs/latest/questions/native-editor/writing-sql). Independent academic demo, not copied proprietary code.
+
+## Limitations
+External database connectors, team sharing, semantic layer and hosted LLM generation are not implemented/verified. Synthetic data only.
+
+## Run locally
+```sh
+pip install -r requirements.txt
+uvicorn app:app --host 127.0.0.1 --port 8080
+```
+Open http://localhost:8080; API docs /docs.
+
+Optional model generation requires private server variables LLM_API_KEY, LLM_MODEL, LLM_ACCESS_TOKEN and optional LLM_BASE_URL. Do not commit credentials.
+
+## Deployment
+Build Dockerfile at repo root; /health check. Public URL not yet assigned for independent deployment. See VALIDATION.md.
