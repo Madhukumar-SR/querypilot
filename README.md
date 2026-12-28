@@ -1,5 +1,11 @@
 # QueryPilot — Read-only SQL analytics
 
+## Live demos
+
+- [Railway](https://querypilot-production-f23ded4a.up.railway.app) — latest independent build succeeded.
+- [Render](https://madhu-querypilot-v2.onrender.com) — configured independent service; check build status before use.
+
+
 Independent portfolio application with original responsive HTML/CSS/JavaScript interface.
 
 ## Stack
@@ -24,4 +30,4 @@ Open http://localhost:8080; API docs /docs.
 Optional model generation requires private server variables LLM_API_KEY, LLM_MODEL, LLM_ACCESS_TOKEN and optional LLM_BASE_URL. Do not commit credentials.
 
 ## Deployment
-Build Dockerfile at repo root; /health check. Public URL not yet assigned for independent deployment. See VALIDATION.md.
+Build Dockerfile at repo root; /health check. See VALIDATION.md.
